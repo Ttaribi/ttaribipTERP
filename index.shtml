@@ -12,10 +12,10 @@
     <ul>
         <li><strong>Name:</strong> Tamunoopubo Taribi</li>
         <li><strong>GitHub Location:</strong> <a href="https://github.com/Ttaribi/ttaribipTERP">https://github.com/Ttaribi/ttaribipTERP</a></li>
-        <li><strong>Render Location:</strong> <a href="YOUR_RENDER_URL"></a></li>
-        <li><strong>Clearing Database Movies:</strong> <a href="/clearCollection"></a></li>
-        <li><strong>Inserting Movies:</strong> <a href="/insertMovies"></a></li>
-        <li><strong>List Movies:</strong> <a href="/listMovies"></a></li>
+        <li><strong>Render Location:</strong> <a href="https://ttaribipterp.onrender.com/">https://ttaribipterp.onrender.com/</a></li>
+        <li><strong>Clearing Database Movies:</strong> <a href="https://ttaribipterp.onrender.com/clearCollection">https://ttaribipterp.onrender.com/clearCollection</a></li>
+        <li><strong>Inserting Movies:</strong> <a href="https://ttaribipterp.onrender.com/insertMovies">https://ttaribipterp.onrender.com/insertMovies</a></li>
+        <li><strong>List Movies:</strong> <a href="https://ttaribipterp.onrender.com/listMovies">https://ttaribipterp.onrender.com/listMovies</a></li>
     </ul>
 </body>
 </html>
